@@ -1,0 +1,8 @@
+ACTA DE SORTEO VERIFICABLE — cierre de la ronda (solo huellas, índices y códigos; sin nombres, semillas ni claves)
+Huella de clave ed25519: 93145c4c69deba4ede47872097f89a90366121c3c6237193b32bdfcb7ea0fb9c
+Huella de clave ml-dsa-65: 0446b1edf5692d0bc86b3c17d3c6257bebe6f79e46c0dc1666f76d521db422c9
+Cabeza final del registro: 4:176acdee7c3f0d4b4ffbe602b4cc5da05614041fde6e078a971195efce4c201c
+Acta f0be1987-d5d5-458d-8a02-f11cea2e2bb3 CANCELADA (entrada 3) con el código EVENTO-SUSPENDIDO
+Acta 08d5ee32-5cd5-4dfb-9fc0-73aa6f2d05a2 SORTEADA (entrada 4): aporte = NIST-BEACON-2.0 pulso 2026-12-14T00:56:00Z valor AA9E867647D20D88F57A11B9E67D71120D5310B589215B855BD12749DF1A76F360BBFE502A8E9E17182E862CEB0B9615D617241FDF9C649E7C5A7CD4DB21C1E0; ganadores por índice en la lista comprometida: [48, 79, 76] (la semilla revelada y los nombres van solo en el paquete del organizador)
+Actas abiertas sin sortear: 0
+Para verificar: paquete .zip del organizador + verificador.py --huellas (de arriba) --cabeza (de arriba) --admitir <memoria> --ancla <su última admisión publicada> --final
