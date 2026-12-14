@@ -1,0 +1,10 @@
+ACTA DE SORTEO VERIFICABLE — publicación de huellas (no contiene datos personales ni secretos)
+Fecha declarada por el emisor (UTC): 2026-12-14T00:49:43Z  — la fecha que cuenta es la del sitio donde se publica
+Formato y reglas: acta-mvp-1 (Fisher-Yates con rechazo; aporte = SHA-256 del texto del testigo)
+Huella de clave ed25519: 93145c4c69deba4ede47872097f89a90366121c3c6237193b32bdfcb7ea0fb9c
+Huella de clave ml-dsa-65: 0446b1edf5692d0bc86b3c17d3c6257bebe6f79e46c0dc1666f76d521db422c9
+Cabeza del registro: 2:4ae2a74aa267c415189e3b2477f21fcda9b659f3a97988b30152c77bb2a56628
+Compromiso acta 08d5ee32-5cd5-4dfb-9fc0-73aa6f2d05a2 (entrada 1): semilla 1724a9ad9c0dd62a06053dda6fdb5c8f18ba3174424f4b2925c2418228e044f5; participantes a34c121ad086ac122c2272a91c442e9b224fbb5d58755626e088972e6e3d18c5 (100); ganadores 3; aporte: pulso del NIST de 2026-12-14T00:56:00Z (si no existe: el primero posterior)
+Compromiso acta f0be1987-d5d5-458d-8a02-f11cea2e2bb3 (entrada 2): semilla f1b54e3bbbfbca20ed56710095b45ac89ea285da03bb8baa1d522f82b0e7a1cb; participantes a34c121ad086ac122c2272a91c442e9b224fbb5d58755626e088972e6e3d18c5 (100); ganadores 3; aporte: pulso del NIST de 2026-12-14T00:56:00Z (si no existe: el primero posterior)
+Actas canceladas hasta hoy: 0
+Reglas: una sola publicación y un solo compromiso por acta, publicados ANTES del pulso del faro; toda cancelación queda firmada en el registro con su semilla.
