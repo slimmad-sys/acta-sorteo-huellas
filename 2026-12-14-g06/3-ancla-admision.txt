@@ -1,0 +1,5 @@
+ACTA DE SORTEO VERIFICABLE — ancla de admisión del verificador independiente (solo huellas)
+Emisor (huellas): ed25519 93145c4c69deba4ede47872097f89a90366121c3c6237193b32bdfcb7ea0fb9c, ml-dsa-65 0446b1edf5692d0bc86b3c17d3c6257bebe6f79e46c0dc1666f76d521db422c9
+Aceptación final: PASS, 4 entradas, pulso del NIST 2026-12-14T00:56:00Z autenticado
+Ancla de admisión (usar como --ancla en la siguiente admisión): 4:176acdee7c3f0d4b4ffbe602b4cc5da05614041fde6e078a971195efce4c201c
+SHA-256 de la memoria del verificador tras admitir: 689cbdae85f939a35ef7e0ffe30fe9413374b5ebda66064fcc6ac59c914dcf22
